@@ -1,9 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%"><defs>
-<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
-<radialGradient id="b" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#16213e"/><stop offset="1" stop-color="#0b1120"/></radialGradient><clipPath id="c"><rect width="1000" height="300" rx="24"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="1000" height="300" fill="url(#b)"/><circle cx="0" cy="0" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="167" cy="83" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="4s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="334" cy="166" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="5s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="501" cy="249" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="6s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle><circle cx="668" cy="32" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="3s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="835" cy="115" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="4s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="2" cy="198" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="5s" begin="1.7999999999999998s" repeatCount="indefinite"/></circle><circle cx="169" cy="281" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="6s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="336" cy="64" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="3s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="503" cy="147" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="4s" begin="2.6999999999999997s" repeatCount="indefinite"/></circle><circle cx="670" cy="230" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="5s" begin="3.0s" repeatCount="indefinite"/></circle><circle cx="837" cy="13" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="6s" begin="3.3s" repeatCount="indefinite"/></circle><circle cx="4" cy="96" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="3s" begin="3.5999999999999996s" repeatCount="indefinite"/></circle><circle cx="171" cy="179" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="4s" begin="3.9s" repeatCount="indefinite"/></circle><circle cx="338" cy="262" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="5s" begin="4.2s" repeatCount="indefinite"/></circle><circle cx="505" cy="45" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="6s" begin="4.5s" repeatCount="indefinite"/></circle><circle cx="672" cy="128" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="3s" begin="4.8s" repeatCount="indefinite"/></circle><circle cx="839" cy="211" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="4s" begin="5.1s" repeatCount="indefinite"/></circle><circle cx="6" cy="294" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="5s" begin="5.3999999999999995s" repeatCount="indefinite"/></circle><circle cx="173" cy="77" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="6s" begin="5.7s" repeatCount="indefinite"/></circle><circle cx="340" cy="160" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="3s" begin="6.0s" repeatCount="indefinite"/></circle><circle cx="507" cy="243" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="4s" begin="6.3s" repeatCount="indefinite"/></circle><circle cx="674" cy="26" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="5s" begin="6.6s" repeatCount="indefinite"/></circle><circle cx="841" cy="109" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="6s" begin="6.8999999999999995s" repeatCount="indefinite"/></circle><circle cx="8" cy="192" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="3s" begin="7.199999999999999s" repeatCount="indefinite"/></circle><circle cx="175" cy="275" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="4s" begin="7.5s" repeatCount="indefinite"/></circle><circle cx="342" cy="58" r="1" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="5s" begin="7.8s" repeatCount="indefinite"/></circle><circle cx="509" cy="141" r="2" fill="#fff" opacity=".4"><animate attributeName="opacity" values=".05;.7;.05" dur="6s" begin="8.1s" repeatCount="indefinite"/></circle>
-<ellipse cx="500" cy="300" rx="420" ry="90" fill="#818cf8" opacity=".12"><animate attributeName="rx" values="380;460;380" dur="8s" repeatCount="indefinite"/></ellipse>
-<text x="500" y="108" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#22d3ee" letter-spacing="9">HELLO, I'M</text>
-<text x="500" y="178" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="74" font-weight="800" fill="url(#t)">Deven Goyal<animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 14;0 0" dur="1.2s" fill="freeze"/></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+  <defs>
+    <linearGradient id="ng" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+      <animate attributeName="x1" values="-0.6;1.6" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.4;2.6" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="gl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <clipPath id="nc">
+      <rect x="0" y="0" width="1000" height="300">
+        <animate attributeName="x" values="-1000;0" dur="1.2s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
 
-<text x="500" y="222" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" fill="#cbd5e1" opacity="0">Computer Science Student<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0;0.015;0.15;0.18;1" dur="16.0s" repeatCount="indefinite"/></text><text x="500" y="222" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" fill="#cbd5e1" opacity="0">AI / ML Engineer<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2;0.215;0.35;0.38;1" dur="16.0s" repeatCount="indefinite"/></text><text x="500" y="222" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" fill="#cbd5e1" opacity="0">Author of 2 books<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.415;0.55;0.58;1" dur="16.0s" repeatCount="indefinite"/></text><text x="500" y="222" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" fill="#cbd5e1" opacity="0">Inventor — 43 patent applications<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6;0.615;0.75;0.78;1" dur="16.0s" repeatCount="indefinite"/></text><text x="500" y="222" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" fill="#cbd5e1" opacity="0">Researcher &amp; hackathon winner<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8;0.815;0.95;0.9999;1" dur="16.0s" repeatCount="indefinite"/></text><rect x="430" y="252" width="0" height="3" rx="1.5" fill="url(#t)"><animate attributeName="width" values="0;140;0" keyTimes="0;.5;1" dur="5s" repeatCount="indefinite"/><animate attributeName="x" values="500;430;500" keyTimes="0;.5;1" dur="5s" repeatCount="indefinite"/></rect></g></svg>
+  <rect width="1000" height="300" fill="#0b1120"/>
+  <ellipse cx="500" cy="150" rx="430" ry="115" fill="url(#gl)">
+    <animate attributeName="opacity" values="0.35;0.85;0.35" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <g fill="#22d3ee">
+    <circle cx="110" cy="55" r="1.4"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="885" cy="75" r="1.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="770" cy="225" r="1.4" fill="#818cf8"><animate attributeName="opacity" values="0.1;0.85;0.1" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="215" cy="245" r="1.4" fill="#f472b6"><animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="48" r="1.4" fill="#fbbf24"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="4.4s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <text x="500" y="96" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="7" fill="#94a3b8">HELLO, I'M</text>
+
+  <g clip-path="url(#nc)">
+    <text x="500" y="158" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="bold" fill="url(#ng)">Deven Goyal</text>
+  </g>
+
+  <g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#cbd5e1" text-anchor="middle">
+    <text x="500" y="203" opacity="0">Computer Science Student
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0;0.03;0.17;0.2;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="500" y="203" opacity="0">AI-ML Engineer
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2;0.23;0.37;0.4;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="500" y="203" opacity="0">Author of 2 books
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.43;0.57;0.6;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="500" y="203" opacity="0">Inventor – 43 patent applications
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6;0.63;0.77;0.8;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="500" y="203" opacity="0">Researcher &amp; hackathon winner
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8;0.83;0.97;0.999;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <rect x="500" y="232" width="0" height="2.5" rx="1.25" fill="url(#lg)">
+    <animate attributeName="width" values="0;190;0" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="500;405;500" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

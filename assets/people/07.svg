@@ -1,4 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96"><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ac3bdc"/><stop offset="1" stop-color="#ad1e61"/></linearGradient></defs>
-<circle cx="48" cy="48" r="44" fill="none" stroke="#ac3bdc" stroke-width="2" stroke-dasharray="6 7" opacity=".9"><animateTransform attributeName="transform" type="rotate" from="0 48 48" to="360 48 48" dur="10s" repeatCount="indefinite"/></circle>
-<circle cx="48" cy="48" r="36" fill="url(#a)"><animate attributeName="r" values="36;38;36" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
-<text x="48" y="58" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="26" font-weight="800" fill="#0b1120">RB</text><g transform="translate(70 70)"><circle r="13" fill="#0a66c2" stroke="#0b1120" stroke-width="3"/><path d="M-4 4L4-4M-1-4H4V1" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="g7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="#0b1120"/>
+  <circle cx="50" cy="50" r="38" fill="url(#g7)">
+    <animate attributeName="r" values="38;41;38" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="50" cy="50" r="44" fill="none" stroke="#f472b6" stroke-width="1.5" stroke-dasharray="6 8">
+    <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="50" y="56" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="bold" fill="#0b1120">RB</text>
+  <g transform="translate(76,76)">
+    <circle cx="0" cy="0" r="9" fill="#3b82f6"/>
+    <text x="0" y="4" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#ffffff">↗</text>
+  </g>
+</svg>

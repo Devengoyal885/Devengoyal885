@@ -1,4 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 60" width="331" height="48"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
-<rect x="0" y="12" width="5" height="30" rx="2.5" fill="url(#g)"><animate attributeName="height" values="0;30;30" keyTimes="0;.4;1" dur="1s" fill="freeze"/></rect>
-<text x="18" y="38" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700" fill="#e2e8f0">Featured Projects<animate attributeName="opacity" values="0;1" dur=".9s" fill="freeze"/></text>
-<rect x="18" y="49" width="0" height="3" rx="1.5" fill="url(#g)"><animate attributeName="width" values="0;354;354;0" keyTimes="0;.25;.8;1" dur="6s" repeatCount="indefinite"/></rect></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 68" width="800" height="68">
+  <defs>
+    <linearGradient id="ul" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="68" fill="#0b1120"/>
+  <rect x="0" y="18" width="0" height="32" rx="3" fill="#f472b6">
+    <animate attributeName="width" values="0;5" dur="0.45s" fill="freeze"/>
+  </rect>
+  <text x="20" y="41" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="bold" fill="#e2e8f0" opacity="0">Featured Projects
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.15s" fill="freeze"/>
+  </text>
+  <rect x="20" y="53" width="0" height="2" fill="url(#ul)">
+    <animate attributeName="width" values="0;260;0" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>
