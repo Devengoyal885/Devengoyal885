@@ -1,10 +1,11 @@
 # Setup (2 minutes)
 
-1. Create a **public** repo named exactly your GitHub username, e.g. `octocat/octocat`.
-2. Unzip this and upload everything to the repo root. Show hidden files so `.github` comes along.
-3. Run `python setup.py` once to fill in your details, or search for `{{` in `README.md` and edit by hand.
-4. Repo Settings > Actions > General > Workflow permissions > **Read and write**.
-5. Actions tab: run **Generate Snake** once, then **Update Recent Activity**.
-6. Edit the Toolbox icon list in `README.md` to match your stack.
+1. On GitHub create a **public repository named exactly `Devengoyal885`** (same as your username) — this makes it your profile README.
+2. Upload everything in this folder to that repo (keep the `assets/` and `.github/` folders). 
+3. Go to **Settings → Actions → General → Workflow permissions → Read and write permissions → Save**.
+4. Go to the **Actions** tab → *Generate Snake Animation* → **Run workflow**. After ~1 minute the `output` branch is created and the snake appears. It then refreshes every 12 hours.
 
-You can delete `SETUP.md`, `setup.py` after setup.
+Notes
+- `.github` is a hidden folder — when uploading from the web, drag the folder itself, or use git.
+- The README links Aditya Singh without a link because no verified profile URL was provided; add one in `README.md`.
+- Edit any text in `README.md` — all data is plain markdown.
