@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200">
+  <defs>
+    <linearGradient id="fl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b1120" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b1120" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="200" fill="#0b1120"/>
+
+  <!-- Row 1: leftward scroll -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0;-420,0" dur="16s" repeatCount="indefinite"/>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#cbd5e1">
+      <rect x="20" y="40" width="96" height="32" rx="16" fill="#0d1117" stroke="#22d3ee" stroke-width="1"/>
+      <text x="68" y="60" text-anchor="middle">Python</text>
+      <rect x="126" y="40" width="76" height="32" rx="16" fill="#0d1117" stroke="#818cf8" stroke-width="1"/>
+      <text x="164" y="60" text-anchor="middle">C++</text>
+      <rect x="212" y="40" width="86" height="32" rx="16" fill="#0d1117" stroke="#f472b6" stroke-width="1"/>
+      <text x="255" y="60" text-anchor="middle">Java</text>
+      <rect x="308" y="40" width="118" height="32" rx="16" fill="#0d1117" stroke="#fbbf24" stroke-width="1"/>
+      <text x="367" y="60" text-anchor="middle">JavaScript</text>
+      <rect x="436" y="40" width="86" height="32" rx="16" fill="#0d1117" stroke="#22d3ee" stroke-width="1"/>
+      <text x="479" y="60" text-anchor="middle">React</text>
+      <rect x="532" y="40" width="104" height="32" rx="16" fill="#0d1117" stroke="#818cf8" stroke-width="1"/>
+      <text x="584" y="60" text-anchor="middle">Node.js</text>
+      <rect x="646" y="40" width="110" height="32" rx="16" fill="#0d1117" stroke="#f472b6" stroke-width="1"/>
+      <text x="701" y="60" text-anchor="middle">REST APIs</text>
+      <rect x="766" y="40" width="106" height="32" rx="16" fill="#0d1117" stroke="#fbbf24" stroke-width="1"/>
+      <text x="819" y="60" text-anchor="middle">MongoDB</text>
+      <rect x="882" y="40" width="90" height="32" rx="16" fill="#0d1117" stroke="#22d3ee" stroke-width="1"/>
+      <text x="927" y="60" text-anchor="middle">MySQL</text>
+      <rect x="982" y="40" width="66" height="32" rx="16" fill="#0d1117" stroke="#818cf8" stroke-width="1"/>
+      <text x="1015" y="60" text-anchor="middle">Git</text>
+    </g>
+  </g>
+
+  <!-- Row 2: rightward scroll -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-420,0;0,0" dur="18s" repeatCount="indefinite"/>
+    <g font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#cbd5e1">
+      <rect x="20" y="100" width="140" height="32" rx="16" fill="#0d1117" stroke="#818cf8" stroke-width="1"/>
+      <text x="90" y="120" text-anchor="middle">Machine Learning</text>
+      <rect x="170" y="100" width="136" height="32" rx="16" fill="#0d1117" stroke="#f472b6" stroke-width="1"/>
+      <text x="238" y="120" text-anchor="middle">Deep Learning</text>
+      <rect x="316" y="100" width="150" height="32" rx="16" fill="#0d1117" stroke="#fbbf24" stroke-width="1"/>
+      <text x="391" y="120" text-anchor="middle">Computer Vision</text>
+      <rect x="476" y="100" width="70" height="32" rx="16" fill="#0d1117" stroke="#22d3ee" stroke-width="1"/>
+      <text x="511" y="120" text-anchor="middle">NLP</text>
+      <rect x="556" y="100" width="118" height="32" rx="16" fill="#0d1117" stroke="#818cf8" stroke-width="1"/>
+      <text x="615" y="120" text-anchor="middle">Generative AI</text>
+      <rect x="684" y="100" width="110" height="32" rx="16" fill="#0d1117" stroke="#f472b6" stroke-width="1"/>
+      <text x="739" y="120" text-anchor="middle">TensorFlow</text>
+      <rect x="804" y="100" width="150" height="32" rx="16" fill="#0d1117" stroke="#fbbf24" stroke-width="1"/>
+      <text x="879" y="120" text-anchor="middle">Predictive Analytics</text>
+      <rect x="964" y="100" width="86" height="32" rx="16" fill="#0d1117" stroke="#22d3ee" stroke-width="1"/>
+      <text x="1007" y="120" text-anchor="middle">Jupyter</text>
+      <rect x="1060" y="100" width="76" height="32" rx="16" fill="#0d1117" stroke="#818cf8" stroke-width="1"/>
+      <text x="1098" y="120" text-anchor="middle">Azure</text>
+      <rect x="1146" y="100" width="62" height="32" rx="16" fill="#0d1117" stroke="#f472b6" stroke-width="1"/>
+      <text x="1177" y="120" text-anchor="middle">AWS</text>
+    </g>
+  </g>
+
+  <rect x="0" y="0" width="120" height="200" fill="url(#fl)"/>
+  <rect x="880" y="0" width="120" height="200" fill="url(#fr)"/>
+</svg>

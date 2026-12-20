@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter></defs>
+<circle cx="60" cy="60" r="46" fill="url(#g)" filter="url(#glow)" opacity=".55"><animate attributeName="opacity" values=".35;.7;.35" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="60" cy="60" r="54" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-dasharray="60 280">
+<animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="60" cy="60" r="46" fill="url(#g)"><animate attributeName="r" values="46;47.5;46" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="60" cy="60" r="46" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+<text x="60" y="71" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#fff">UU</text><g><circle cx="94" cy="94" r="14" fill="#0A66C2" stroke="#0b1020" stroke-width="3"/><text x="94" y="99" text-anchor="middle" font-family="Arial" font-weight="800" font-size="13" fill="#fff">in</text></g>
+</svg>
