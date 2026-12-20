@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 76" width="1000" height="76" role="img" fill="none">
+<defs>
+<linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+<style>
+.s{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace}
+</style>
+</defs>
+
+<text class="m" x="2" y="20" font-size="12.5" letter-spacing="3.5" fill="#22d3ee">01 — ABOUT</text>
+<text class="s" x="0" y="54" font-size="30" font-weight="750" fill="#e6edf3" letter-spacing="-.4">About me
+  <animate attributeName="opacity" values="0;1" dur=".6s" fill="freeze"/></text>
+<text class="m" x="998" y="53" text-anchor="end" font-size="12" letter-spacing="1.5" fill="#8b98a9">whoami.sh</text>
+<rect x="0" y="66" width="1000" height="2" rx="1" fill="#2a3649" opacity=".6"/>
+<rect x="0" y="66" width="0" height="2.4" rx="1.2" fill="url(#ln)">
+  <animate attributeName="width" values="0;1000;1000" keyTimes="0;.12;1" dur="9s" repeatCount="indefinite"/></rect>
+<circle cy="67" r="3.5" fill="#22d3ee">
+  <animate attributeName="cx" values="0;1000;1000" keyTimes="0;.12;1" dur="9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.12;.14;1" dur="9s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,66 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"      # every 6 hours
+  workflow_dispatch:             # run it manually from the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - "scripts/update_stats.py"
+      - "scripts/theme.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats, streak, languages and activity graph
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python scripts/update_stats.py
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        continue-on-error: true
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: Place snake files
+        run: |
+          mkdir -p assets/live/light assets/live/dark
+          [ -f dist/snake-light.svg ] && cp dist/snake-light.svg assets/live/light/snake.svg || echo "no light snake"
+          [ -f dist/snake-dark.svg ]  && cp dist/snake-dark.svg  assets/live/dark/snake.svg  || echo "no dark snake"
+
+      - name: Commit changes
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "chore: refresh profile graphs"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194 38" width="194" height="38" role="img" fill="none">
+<defs>
+
+<style>
+.s{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace}
+</style>
+</defs>
+
+<rect x=".75" y=".75" width="192.5" height="36.5" rx="18.25" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="192.5" height="36.5" rx="18.25" stroke="#34d399" stroke-width="1.5" stroke-dasharray="26 388" pathLength="465">
+  <animate attributeName="stroke-dashoffset" values="0;-465" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="20" cy="19.0" r="4.2" fill="#34d399"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text class="s" x="34" y="23.7" font-size="13.5" font-weight="600" fill="#e6edf3">All Publications  ↗</text>
+</svg>

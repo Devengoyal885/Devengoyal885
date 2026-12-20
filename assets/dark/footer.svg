@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" width="1000" height="170" role="img" fill="none">
+<defs>
+
+<style>
+.s{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace}
+</style>
+</defs>
+
+<clipPath id="fc"><rect width="1000" height="170" rx="22"/></clipPath>
+<g clip-path="url(#fc)">
+  <rect width="1000" height="170" fill="#111827"/>
+  <path d="M0 128 Q62 116 125 128 T250 128 Q312 116 375 128 T500 128 Q562 116 625 128 T750 128 Q812 116 875 128 T1000 128 Q1062 116 1125 128 T1250 128 Q1312 116 1375 128 T1500 128 Q1562 116 1625 128 T1750 128 Q1812 116 1875 128 T2000 128 Q2062 116 2125 128 T2250 128 L2000 170 L0 170Z" fill="#22d3ee" fill-opacity="0.16"><animateTransform attributeName="transform" type="translate" values="0 0;-1000 0" dur="18s" repeatCount="indefinite"/></path><path d="M0 134 Q62 125 125 134 T250 134 Q312 125 375 134 T500 134 Q562 125 625 134 T750 134 Q812 125 875 134 T1000 134 Q1062 125 1125 134 T1250 134 Q1312 125 1375 134 T1500 134 Q1562 125 1625 134 T1750 134 Q1812 125 1875 134 T2000 134 Q2062 125 2125 134 T2250 134 L2000 170 L0 170Z" fill="#a78bfa" fill-opacity="0.12"><animateTransform attributeName="transform" type="translate" values="0 0;-1000 0" dur="26s" repeatCount="indefinite"/></path><path d="M0 140 Q62 134 125 140 T250 140 Q312 134 375 140 T500 140 Q562 134 625 140 T750 140 Q812 134 875 140 T1000 140 Q1062 134 1125 140 T1250 140 Q1312 134 1375 140 T1500 140 Q1562 134 1625 140 T1750 140 Q1812 134 1875 140 T2000 140 Q2062 134 2125 140 T2250 140 L2000 170 L0 170Z" fill="#34d399" fill-opacity="0.1"><animateTransform attributeName="transform" type="translate" values="0 0;-1000 0" dur="14s" repeatCount="indefinite"/></path>
+</g>
+<rect x=".75" y=".75" width="998.5" height="168.5" rx="22" stroke="#2a3649" stroke-width="1.5"/>
+<text class="s" x="500" y="62" text-anchor="middle" font-size="26" font-weight="750" fill="#e6edf3" letter-spacing="3">THANK YOU FOR VISITING</text>
+<text class="m" x="500" y="90" text-anchor="middle" font-size="12.5" letter-spacing="2.5" fill="#8b98a9">CONNECTION_ESTABLISHED // READY_FOR_COLLABORATION</text>
+<circle cx="500" cy="112" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text class="m" x="500" y="154" text-anchor="middle" font-size="11.5" fill="#8b98a9">© 2026 Deven Goyal  ·  Built with SVG, Python &amp; GitHub Actions</text>
+</svg>

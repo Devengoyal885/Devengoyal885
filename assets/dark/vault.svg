@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 324" width="1000" height="324" role="img" fill="none">
+<defs>
+
+<style>
+.s{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace}
+</style>
+</defs>
+<g transform="translate(0,0)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.1667;1" dur="0.60s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+<circle cx="52" cy="48.0" r="27" fill="#fbbf24" fill-opacity=".0"><animate attributeName="r" values="27;38;27" dur="3s" begin="-0.0s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values=".3;0;.3" dur="3s" begin="-0.0s" repeatCount="indefinite"/></circle>
+<circle cx="52" cy="48.0" r="27" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#fbbf24" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#fbbf24">1ST</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#fbbf24">WINNER</text>
+<text class="s" x="96" y="56" font-size="16" font-weight="700" fill="#e6edf3">AI for Social Good</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">IIT Ropar</text></g><g transform="translate(344,0)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2857;1" dur="0.70s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+<circle cx="52" cy="48.0" r="27" fill="#fbbf24" fill-opacity=".0"><animate attributeName="r" values="27;38;27" dur="3s" begin="-0.5s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values=".3;0;.3" dur="3s" begin="-0.5s" repeatCount="indefinite"/></circle>
+<circle cx="52" cy="48.0" r="27" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#fbbf24" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#fbbf24">1ST</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#fbbf24">WINNER</text>
+<text class="s" x="96" y="56" font-size="16" font-weight="700" fill="#e6edf3">Stack Sprint 1.0</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">Hackathon</text></g><g transform="translate(688,0)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3750;1" dur="0.80s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+<circle cx="52" cy="48.0" r="27" fill="#fbbf24" fill-opacity=".0"><animate attributeName="r" values="27;38;27" dur="3s" begin="-1.0s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values=".3;0;.3" dur="3s" begin="-1.0s" repeatCount="indefinite"/></circle>
+<circle cx="52" cy="48.0" r="27" fill="#fbbf24" fill-opacity=".14" stroke="#fbbf24" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#fbbf24" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#fbbf24">1ST</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#fbbf24">WINNER</text>
+<text class="s" x="96" y="56" font-size="16" font-weight="700" fill="#e6edf3">Tekathon 5.0</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">Hackathon</text></g><g transform="translate(0,114)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4444;1" dur="0.90s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+
+<circle cx="52" cy="48.0" r="27" fill="#9fb0c3" fill-opacity=".14" stroke="#9fb0c3" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#9fb0c3" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#9fb0c3">RUP</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#9fb0c3">RUNNER-UP</text>
+<text class="s" x="96" y="56" font-size="16" font-weight="700" fill="#e6edf3">PeaceOfCode</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">IIT Ropar</text></g><g transform="translate(344,114)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5000;1" dur="1.00s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+
+<circle cx="52" cy="48.0" r="27" fill="#9fb0c3" fill-opacity=".14" stroke="#9fb0c3" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#9fb0c3" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#9fb0c3">2ND</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#9fb0c3">2ND PLACE</text>
+<text class="s" x="96" y="56" font-size="14.5" font-weight="700" fill="#e6edf3">Vibe Coding Hackathon 2026</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">Out of 676 teams</text></g><g transform="translate(688,114)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5455;1" dur="1.10s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+
+<circle cx="52" cy="48.0" r="27" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#a78bfa" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#a78bfa">T10</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#a78bfa">TOP 10</text>
+<text class="s" x="96" y="56" font-size="16" font-weight="700" fill="#e6edf3">SAP HackFest 2026</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">Grand Finale</text></g><g transform="translate(0,228)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5833;1" dur="1.20s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+
+<circle cx="52" cy="48.0" r="27" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#22d3ee" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#22d3ee">FIN</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#22d3ee">FINAL ROUND</text>
+<text class="s" x="96" y="56" font-size="16" font-weight="700" fill="#e6edf3">India Innovates 2026</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">Out of 25,862 teams</text></g><g transform="translate(344,228)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6154;1" dur="1.30s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+
+<circle cx="52" cy="48.0" r="27" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#34d399" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#34d399">SEL</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#34d399">SELECTED</text>
+<text class="s" x="96" y="56" font-size="16" font-weight="700" fill="#e6edf3">SmartEarth 2026</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">2026 edition</text></g><g transform="translate(688,228)"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6429;1" dur="1.40s" begin="0s" fill="freeze"/>
+<rect x=".75" y=".75" width="310.5" height="94.5" rx="16" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+
+<circle cx="52" cy="48.0" r="27" fill="#fb7185" fill-opacity=".14" stroke="#fb7185" stroke-width="2"/>
+<circle cx="52" cy="48.0" r="21" stroke="#fb7185" stroke-opacity=".45" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0 52 48.0" to="360 52 48.0" dur="14s" repeatCount="indefinite"/></circle>
+<text class="m" x="52" y="53.0" text-anchor="middle" font-size="14" font-weight="800" fill="#fb7185">418</text>
+<text class="m" x="96" y="32" font-size="10.5" letter-spacing="2" fill="#fb7185">ALL INDIA RANK</text>
+<text class="s" x="96" y="56" font-size="16" font-weight="700" fill="#e6edf3">SilverZone IMO</text>
+<text class="s" x="96" y="76" font-size="12.5" fill="#8b98a9">AIR 418</text></g>
+</svg>

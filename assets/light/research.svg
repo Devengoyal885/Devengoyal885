@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 292" width="1000" height="292" role="img" fill="none">
+<defs>
+<linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<style>
+.s{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace}
+</style>
+</defs>
+
+<rect x=".75" y=".75" width="320" height="290.5" rx="20" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="330.75" y=".75" width="668.5" height="290.5" rx="20" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<text class="m" x="32" y="46" font-size="11" letter-spacing="3" fill="#59636e">INTELLECTUAL PROPERTY</text>
+<text class="s" x="32" y="150" font-size="104" font-weight="850" fill="url(#pg)" letter-spacing="-3">43</text>
+<text class="s" x="34" y="184" font-size="17" font-weight="700" fill="#1f2328">Patent applications</text>
+<text class="s" x="34" y="208" font-size="13" fill="#59636e">Patent Writer · Chandigarh University</text>
+<rect x="34" y="232" width="252" height="6" rx="3" fill="#e3e8ee"/>
+<rect x="34" y="232" width="0" height="6" rx="3" fill="url(#pg)"><animate attributeName="width" values="0;0;252;252" keyTimes="0;.05;.35;1" dur="14.0s" repeatCount="indefinite"/></rect>
+<text class="m" x="352" y="46" font-size="11" letter-spacing="3" fill="#59636e">PUBLISHED RESEARCH</text>
+<text class="m" x="968" y="46" text-anchor="end" font-size="11" letter-spacing="2" fill="#0e7490">6 PAPERS · ZENODO</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0571;0.0893;0.9143;0.9786;1" dur="14.0s" repeatCount="indefinite"/><text class="m" x="352" y="100" font-size="12" fill="#6d28d9">01</text><text class="s" x="388" y="100" font-size="15" fill="#1f2328">Music &amp; frequencies — a review</text><line x1="352" y1="111" x2="968" y2="111" stroke="#d0d7de" stroke-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0821;0.1143;0.9143;0.9786;1" dur="14.0s" repeatCount="indefinite"/><text class="m" x="352" y="131" font-size="12" fill="#6d28d9">02</text><text class="s" x="388" y="131" font-size="15" fill="#1f2328">Image feature extraction &amp; classification</text><line x1="352" y1="142" x2="968" y2="142" stroke="#d0d7de" stroke-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1071;0.1393;0.9143;0.9786;1" dur="14.0s" repeatCount="indefinite"/><text class="m" x="352" y="162" font-size="12" fill="#6d28d9">03</text><text class="s" x="388" y="162" font-size="15" fill="#1f2328">EEG responses to music</text><line x1="352" y1="173" x2="968" y2="173" stroke="#d0d7de" stroke-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1321;0.1643;0.9143;0.9786;1" dur="14.0s" repeatCount="indefinite"/><text class="m" x="352" y="193" font-size="12" fill="#6d28d9">04</text><text class="s" x="388" y="193" font-size="15" fill="#1f2328">Smart tire architecture</text><line x1="352" y1="204" x2="968" y2="204" stroke="#d0d7de" stroke-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1571;0.1893;0.9143;0.9786;1" dur="14.0s" repeatCount="indefinite"/><text class="m" x="352" y="224" font-size="12" fill="#6d28d9">05</text><text class="s" x="388" y="224" font-size="15" fill="#1f2328">Sleep and its efficiency</text><line x1="352" y1="235" x2="968" y2="235" stroke="#d0d7de" stroke-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1821;0.2143;0.9143;0.9786;1" dur="14.0s" repeatCount="indefinite"/><text class="m" x="352" y="255" font-size="12" fill="#6d28d9">06</text><text class="s" x="388" y="255" font-size="15" fill="#1f2328">AI-enabled smart dustbin</text><line x1="352" y1="266" x2="968" y2="266" stroke="#d0d7de" stroke-opacity=".6"/></g>
+</svg>

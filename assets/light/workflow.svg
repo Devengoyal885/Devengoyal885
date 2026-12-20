@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" fill="none">
+<defs>
+<linearGradient id="fl" gradientUnits="userSpaceOnUse" x1="100" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#0e7490"/><stop offset=".5" stop-color="#6d28d9"/><stop offset="1" stop-color="#be123c"/></linearGradient>
+<style>
+.s{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace}
+</style>
+</defs>
+<rect x=".75" y=".75" width="998.5" height="230.5" rx="20" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/><line x1="100" y1="78" x2="900" y2="78" stroke="#d0d7de" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/><line x1="100" y1="78" x2="100" y2="78" stroke="url(#fl)" stroke-width="3.5" stroke-linecap="round"><animate attributeName="x2" values="100;100;900;900;100" keyTimes="0;.02;.82;.96;1" dur="12.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.8;.9;.97;1" dur="12.0s" repeatCount="indefinite"/></line>
+<g transform="translate(100,78)">
+  <circle r="34" fill="#0e7490" fill-opacity="0">
+    <animate attributeName="fill-opacity" values="0;0;.28;0;0" keyTimes="0;0.0000;0.0200;0.1200;1" dur="12.0s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="30;30;42;30;30" keyTimes="0;0.0000;0.0200;0.1200;1" dur="12.0s" repeatCount="indefinite"/></circle>
+  <circle r="30" fill="#eaeef2" stroke="#0e7490" stroke-width="2.2"/>
+  <text class="m" y="6" text-anchor="middle" font-size="17" font-weight="800" fill="#0e7490">01</text>
+</g>
+<text class="s" x="100" y="152" text-anchor="middle" font-size="19" font-weight="750" fill="#1f2328">Idea</text>
+<text class="s" x="100" y="176" text-anchor="middle" font-size="13" fill="#59636e">AI · Health · Sustainability</text>
+<g transform="translate(300,78)">
+  <circle r="34" fill="#6d28d9" fill-opacity="0">
+    <animate attributeName="fill-opacity" values="0;0;.28;0;0" keyTimes="0;0.1900;0.2200;0.3200;1" dur="12.0s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="30;30;42;30;30" keyTimes="0;0.1900;0.2200;0.3200;1" dur="12.0s" repeatCount="indefinite"/></circle>
+  <circle r="30" fill="#eaeef2" stroke="#6d28d9" stroke-width="2.2"/>
+  <text class="m" y="6" text-anchor="middle" font-size="17" font-weight="800" fill="#6d28d9">02</text>
+</g>
+<text class="s" x="300" y="152" text-anchor="middle" font-size="19" font-weight="750" fill="#1f2328">Research</text>
+<text class="s" x="300" y="176" text-anchor="middle" font-size="13" fill="#59636e">6 papers on Zenodo</text>
+<g transform="translate(500,78)">
+  <circle r="34" fill="#047857" fill-opacity="0">
+    <animate attributeName="fill-opacity" values="0;0;.28;0;0" keyTimes="0;0.3900;0.4200;0.5200;1" dur="12.0s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="30;30;42;30;30" keyTimes="0;0.3900;0.4200;0.5200;1" dur="12.0s" repeatCount="indefinite"/></circle>
+  <circle r="30" fill="#eaeef2" stroke="#047857" stroke-width="2.2"/>
+  <text class="m" y="6" text-anchor="middle" font-size="17" font-weight="800" fill="#047857">03</text>
+</g>
+<text class="s" x="500" y="152" text-anchor="middle" font-size="19" font-weight="750" fill="#1f2328">Build</text>
+<text class="s" x="500" y="176" text-anchor="middle" font-size="13" fill="#59636e">Full-stack + ML</text>
+<g transform="translate(700,78)">
+  <circle r="34" fill="#b45309" fill-opacity="0">
+    <animate attributeName="fill-opacity" values="0;0;.28;0;0" keyTimes="0;0.5900;0.6200;0.7200;1" dur="12.0s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="30;30;42;30;30" keyTimes="0;0.5900;0.6200;0.7200;1" dur="12.0s" repeatCount="indefinite"/></circle>
+  <circle r="30" fill="#eaeef2" stroke="#b45309" stroke-width="2.2"/>
+  <text class="m" y="6" text-anchor="middle" font-size="17" font-weight="800" fill="#b45309">04</text>
+</g>
+<text class="s" x="700" y="152" text-anchor="middle" font-size="19" font-weight="750" fill="#1f2328">Protect</text>
+<text class="s" x="700" y="176" text-anchor="middle" font-size="13" fill="#59636e">43 patent applications</text>
+<g transform="translate(900,78)">
+  <circle r="34" fill="#be123c" fill-opacity="0">
+    <animate attributeName="fill-opacity" values="0;0;.28;0;0" keyTimes="0;0.7900;0.8200;0.9200;1" dur="12.0s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="30;30;42;30;30" keyTimes="0;0.7900;0.8200;0.9200;1" dur="12.0s" repeatCount="indefinite"/></circle>
+  <circle r="30" fill="#eaeef2" stroke="#be123c" stroke-width="2.2"/>
+  <text class="m" y="6" text-anchor="middle" font-size="17" font-weight="800" fill="#be123c">05</text>
+</g>
+<text class="s" x="900" y="152" text-anchor="middle" font-size="19" font-weight="750" fill="#1f2328">Compete</text>
+<text class="s" x="900" y="176" text-anchor="middle" font-size="13" fill="#59636e">38 hackathons · 5 podiums</text><circle r="6" cy="0" fill="#1f2328"><animateMotion dur="12.0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.02;.82;1" calcMode="linear" path="M100,78 L900,78"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.82;.9;1" dur="12.0s" repeatCount="indefinite"/></circle><text class="m" x="500" y="212" text-anchor="middle" font-size="11" letter-spacing="3" fill="#59636e">IDEA → RESEARCH → BUILD → PROTECT → COMPETE</text>
+</svg>

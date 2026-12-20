@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 139 38" width="139" height="38" role="img" fill="none">
+<defs>
+
+<style>
+.s{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace}
+</style>
+</defs>
+
+<rect x=".75" y=".75" width="137.5" height="36.5" rx="18.25" fill="#111827" stroke="#2a3649" stroke-width="1.5"/>
+<rect x=".75" y=".75" width="137.5" height="36.5" rx="18.25" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="26 278" pathLength="333">
+  <animate attributeName="stroke-dashoffset" values="0;-333" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="20" cy="19.0" r="4.2" fill="#22d3ee"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text class="s" x="34" y="23.7" font-size="13.5" font-weight="600" fill="#e6edf3">Open When  ↗</text>
+</svg>

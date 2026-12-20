@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 214" width="1000" height="214" role="img" fill="none">
+<defs>
+<linearGradient id="bk0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d28d9"/><stop offset="1" stop-color="#0e7490"/></linearGradient><linearGradient id="bk1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#b45309"/></linearGradient>
+<style>
+.s{font-family:-apple-system,'Segoe UI','Helvetica Neue',Arial,'Noto Sans',sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,'DejaVu Sans Mono',monospace}
+</style>
+</defs>
+<g transform="translate(0,0)">
+<rect x=".75" y=".75" width="482.5" height="212.5" rx="20" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<g transform="translate(28,22)">
+  <animateTransform attributeName="transform" type="translate" values="28 22;28 15;28 22" dur="5s" begin="-0.0s" repeatCount="indefinite"/>
+  <rect width="144" height="170" rx="10" fill="url(#bk0)"/>
+  <rect width="10" height="170" rx="5" fill="#000" fill-opacity=".16"/>
+  <g transform="translate(6,0)"><path d="M62 46a26 26 0 1 0 28 36a22 22 0 1 1-28-36z" fill="#fff" fill-opacity=".92"/><circle cx="30" cy="40" r="1.8" fill="#fff"><animate attributeName="opacity" values="1;.1;1" dur="2.0s" begin="-0.0s" repeatCount="indefinite"/></circle><circle cx="96" cy="34" r="1.8" fill="#fff"><animate attributeName="opacity" values="1;.1;1" dur="2.6s" begin="-0.4s" repeatCount="indefinite"/></circle><circle cx="110" cy="70" r="1.8" fill="#fff"><animate attributeName="opacity" values="1;.1;1" dur="3.2s" begin="-0.8s" repeatCount="indefinite"/></circle><circle cx="36" cy="110" r="1.8" fill="#fff"><animate attributeName="opacity" values="1;.1;1" dur="3.8s" begin="-1.2000000000000002s" repeatCount="indefinite"/></circle><circle cx="100" cy="120" r="1.8" fill="#fff"><animate attributeName="opacity" values="1;.1;1" dur="4.4s" begin="-1.6s" repeatCount="indefinite"/></circle><circle cx="70" cy="134" r="1.8" fill="#fff"><animate attributeName="opacity" values="1;.1;1" dur="5.0s" begin="-2.0s" repeatCount="indefinite"/></circle></g>
+  <text class="s" x="77" y="156" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fff" letter-spacing=".5">THE SLEEP CODE</text>
+</g>
+<text class="m" x="204" y="62" font-size="11" letter-spacing="3" fill="#6d28d9">BOOK · 01</text>
+<text class="s" x="204" y="102" font-size="28" font-weight="800" fill="#1f2328" letter-spacing="-.4">The Sleep Code</text>
+<text class="s" x="204" y="132" font-size="13.5" fill="#59636e">Written by Deven Goyal.</text>
+<text class="s" x="204" y="152" font-size="13.5" fill="#59636e">Published on Amazon.</text>
+<text class="m" x="204" y="186" font-size="12" fill="#0e7490">Available on Amazon ↗</text></g><g transform="translate(516,0)">
+<rect x=".75" y=".75" width="482.5" height="212.5" rx="20" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<g transform="translate(28,22)">
+  <animateTransform attributeName="transform" type="translate" values="28 22;28 15;28 22" dur="5s" begin="-1.7s" repeatCount="indefinite"/>
+  <rect width="144" height="170" rx="10" fill="url(#bk1)"/>
+  <rect width="10" height="170" rx="5" fill="#000" fill-opacity=".16"/>
+  <g transform="translate(6,0)"><rect x="32" y="52" width="80" height="56" rx="6" fill="#fff" fill-opacity=".92"/><path d="M32 58l40 30l40-30" stroke="#0b1220" stroke-opacity=".55" stroke-width="3" stroke-linejoin="round"/><circle cx="72" cy="88" r="7" fill="#fb7185"><animate attributeName="r" values="7;9;7" dur="2.4s" repeatCount="indefinite"/></circle></g>
+  <text class="s" x="77" y="156" text-anchor="middle" font-size="13.5" font-weight="800" fill="#fff" letter-spacing=".5">OPEN WHEN</text>
+</g>
+<text class="m" x="204" y="62" font-size="11" letter-spacing="3" fill="#0e7490">BOOK · 02</text>
+<text class="s" x="204" y="102" font-size="28" font-weight="800" fill="#1f2328" letter-spacing="-.4">Open When</text>
+<text class="s" x="204" y="132" font-size="13.5" fill="#59636e">Written by Deven Goyal.</text>
+<text class="s" x="204" y="152" font-size="13.5" fill="#59636e">Published on Amazon.</text>
+<text class="m" x="204" y="186" font-size="12" fill="#b45309">Available on Amazon ↗</text></g>
+</svg>
