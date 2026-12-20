@@ -6,7 +6,6 @@
 
 [LinkedIn](https://www.linkedin.com/in/deven-goyal) · [GitHub](https://github.com/Devengoyal885) · [LeetCode](https://leetcode.com/u/Devengoyal/) · [Hashnode](https://hashnode.com/@devengoyal) · [Credly](https://www.credly.com/users/deven-goyal) · [X](https://x.com/DevenGoyal3091) · [Instagram](https://instagram.com/deven_goyal.28) · [ORCID](https://orcid.org/0009-0004-0480-1048) · [Email](mailto:devenxcelerate@gmail.com)
 
-<img src="assets/counters.svg" width="100%" alt="Counters" />
 
 </div>
 
